@@ -1,15 +1,15 @@
-DESCRIÇÃO
+# DESCRIÇÃO
 
 Efetuar o cadastro de turmas no sistema
 
-ATORES
+# ATORES
 
 Secretária
-PRÉ-CONDIÇÕES
+# PRÉ-CONDIÇÕES
 
 Cadastro de curso
 Cadastro de disciplina
-FLUXO PRINCIPAL
+# FLUXO PRINCIPAL
 
 Usuário acessa o cadastro de turmas
 Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
@@ -26,7 +26,7 @@ Sistema valida regra de negócio RN1
 Sistema exibe mensagem "Já existe turma com o mesmo nome"
 ESTRUTURA DE DADOS
 
-TURMA
+# TURMA
 
 NOME
 TURNO
