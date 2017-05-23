@@ -8,7 +8,7 @@ Cadastrar professor
 
 Cadastrar responsável
 
-Cadastrar turma
+[Cadastrar turma](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Turma)
 
 ### Acadêmico
 
