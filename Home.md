@@ -1,10 +1,15 @@
 ### Cadastros
 
 Cadastrar disciplina
+
 Cadastrar professor
-Cadastrar aluno
+
+[Cadastrar aluno](https://github.com/EduardoLee/Eduardo.wiki.git)
+
 Cadastrar responsável
+
 Cadastrar turma
+
 ### Acadêmico
 
 Enturmar aluno
