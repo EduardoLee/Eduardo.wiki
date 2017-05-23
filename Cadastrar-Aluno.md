@@ -45,7 +45,7 @@ FLUXO PRINCIPAL
 
 ### ESTRUTURA DE DADOS
 
-1. Aluno
+**1. Aluno**
 
 1.1 Nome
 
@@ -63,7 +63,7 @@ FLUXO PRINCIPAL
 
 1.8 Data de entrada
 
-2. Responsável
+**2. Responsável**
 
 2.1 Nome
 
