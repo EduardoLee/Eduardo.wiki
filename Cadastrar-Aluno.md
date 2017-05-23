@@ -1,0 +1,67 @@
+# TITULO
+
+### NOME
+
+Cadastro de aluno
+
+### DESCRIÇÃO
+
+Cadastro de alunos no sistema
+
+### ATORES
+
+Funcionário da Secretaria
+
+Aluno
+
+### PRÉ-CONDIÇÕES
+
+FLUXO PRINCIPAL
+
+1.Documentos do responsável do aluno, para os menores de idade.
+* RG
+* CPF
+* COMPROVANTE DE RESIDÊNCIA
+* ASSINATURA
+
+2.Documentos do aluno
+* RG
+* CPF
+* HISTÓRICO DO ENSINO FUNDAMENTAL
+* COMPROVANTE DE RESIDÊNCIA
+* ASSINATURA
+
+### FLUXOS ALTERNATIVOS
+
+1.Funcionário seleciona opção "cadastrar aluno"
+
+2.Confere documentos e preenche os dados
+
+3.Salva o cadastro
+
+4.Imprime o comprovante de matrícula e recolhe as assinaturas
+
+5.Finaliza e volta para tela de início
+
+### ESTRUTURA DE DADOS
+
+1.Aluno
+1.1 Nome
+1.2 RG
+1.3 CPF
+1.4 Endereço
+1.5 Telefone
+1.6 Data de nascimento
+1.7 Turma
+1.8 Data de entrada
+
+2.Reponsável
+2.1 Nome
+2.2 RG
+2.3 CPF
+2.4 Endereço
+2.5 Telefone
+2.6 Alunos relacionados
+### REGRAS DE NEGÓCIO
+
+1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
