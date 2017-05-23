@@ -1,5 +1,3 @@
-# TITULO
-
 ### NOME
 
 Cadastro de disciplina
