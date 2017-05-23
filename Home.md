@@ -1,12 +1,12 @@
 ### Cadastros
 
-Cadastrar disciplina
+[Cadastrar disciplina](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Disciplina)
 
-Cadastrar professor
+[Cadastrar professor](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Professor)
 
-[Cadastrar aluno](https://github.com/EduardoLee/Eduardo.wiki.git)
+[Cadastrar aluno](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Aluno)
 
-Cadastrar responsável
+[Cadastrar responsável](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Respons%C3%A1vel)
 
 [Cadastrar turma](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Turma)
 
