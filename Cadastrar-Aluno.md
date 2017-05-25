@@ -1,21 +1,12 @@
 ### NOME
-
 Cadastro de aluno
-
 ### DESCRIÇÃO
-
 Cadastro de alunos no sistema
-
 ### ATORES
-
 Funcionário da Secretaria
 
 Aluno
-
 ### PRÉ-CONDIÇÕES
-
-FLUXO PRINCIPAL
-
 1.Documentos do responsável do aluno, para os menores de idade.
 * RG
 * CPF
@@ -28,9 +19,7 @@ FLUXO PRINCIPAL
 * HISTÓRICO DO ENSINO FUNDAMENTAL
 * COMPROVANTE DE RESIDÊNCIA
 * ASSINATURA
-
-### FLUXOS ALTERNATIVOS
-
+### FLUXO PRINCIPAL
 1.Funcionário seleciona opção "cadastrar aluno"
 
 2.Confere documentos e preenche os dados
@@ -40,9 +29,15 @@ FLUXO PRINCIPAL
 4.Imprime o comprovante de matrícula e recolhe as assinaturas
 
 5.Finaliza e volta para tela de início
+### FLUXOS ALTERNATIVOS
+1.Alteração de aluno
 
+    1.1 Funcionário seleciona opção "alterar aluno"
+
+    1.2 Altera os dados ou exclui o cadastro
+
+    1.3 Salva as alterações
 ### ESTRUTURA DE DADOS
-
 **1. Aluno**
 
     1.1 Nome
@@ -75,5 +70,4 @@ FLUXO PRINCIPAL
 
     2.6 Alunos relacionados
 ### REGRAS DE NEGÓCIO
-
 1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
