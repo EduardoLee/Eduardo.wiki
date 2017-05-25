@@ -6,19 +6,19 @@ Secretária
 Cadastro de curso
 Cadastro de disciplina
 ### FLUXO PRINCIPAL
-1.Usuário acessa o cadastro de turmas
+1. Usuário acessa o cadastro de turmas
 
-2.Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
+2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
 
-3.Usuário seleciona opção "INCLUIR"
+3. Usuário seleciona opção "INCLUIR"
 
-4.Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
 
-5.Usuário preenche todos os campos e clica em "SALVAR"
+5. Usuário preenche todos os campos e clica em "SALVAR"
 
-6.Sistema valida as informações de acordo com as regras: RN1, RN2
+6. Sistema valida as informações de acordo com as regras: RN1, RN2
 
-7.Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 ### FLUXOS ALTERNATIVOS
 Nome da turma duplicado
 
