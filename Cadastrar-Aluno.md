@@ -20,15 +20,15 @@ Aluno
 * COMPROVANTE DE RESIDÊNCIA
 * ASSINATURA
 ### FLUXO PRINCIPAL
-1.Funcionário seleciona opção "cadastrar aluno"
+1. Funcionário seleciona opção "cadastrar aluno"
 
-2.Confere documentos e preenche os dados
+2. Confere documentos e preenche os dados
 
-3.Salva o cadastro
+3. Salva o cadastro
 
-4.Imprime o comprovante de matrícula e recolhe as assinaturas
+4. Imprime o comprovante de matrícula e recolhe as assinaturas
 
-5.Finaliza e volta para tela de início
+5. Finaliza e volta para tela de início
 ### FLUXOS ALTERNATIVOS
 1.Alteração de aluno
 
