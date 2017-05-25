@@ -7,7 +7,15 @@ Funcionário da secretaria
 
 Professor
 ### PRÉ-CONDIÇÕES
-{ Pré condição 1}
+1. Documentos necessário para cadastro do professor
+    1.1
+
+    1.
+
+    1.
+
+    1.
+
 FLUXO PRINCIPAL
 
 1. Funcionário seleciona opção "cadastrar professor"
@@ -28,10 +36,18 @@ FLUXO PRINCIPAL
 
     1.3 Salva as alterações
 ### ESTRUTURA DE DADOS
-1.{Campo 1}
+Nome
 
-2.{Campo 2}
+Data de Nascimento
 
-3.{Campo 3}
+RG
+
+CPF
+
+Endereço
+
+Turma relacionadas
+
+Área de ensino
 ### REGRAS DE NEGÓCIO
 (RN1){Regra de negócio 1}
