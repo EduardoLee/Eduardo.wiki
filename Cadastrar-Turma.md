@@ -23,18 +23,25 @@ Cadastro de disciplina
 Nome da turma duplicado
 
 Sistema valida regra de negócio RN1
+
 Sistema exibe mensagem "Já existe turma com o mesmo nome"
-ESTRUTURA DE DADOS
-### TURMA
-NOME
-TURNO
-CURSO
-DISCIPLINA
-ANO LETIVO
+### ESTRUTURA DE DADOS
+1.TURMA
+
+    1.1 NOME
+
+    1.2 TURNO
+
+    1.3 CURSO
+
+    1.4 DISCIPLINA
+
+    1.5 ANO LETIVO
 ### REGRAS DE NEGÓCIO
 (RN1) Validar o nome da turma
 
 O sistema não deve permitir o cadastro de turma com um nome já existente
+
 (RN2) Validar a duplicidade de curso/ano/disciplina
 
 O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
