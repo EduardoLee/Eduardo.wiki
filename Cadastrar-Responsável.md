@@ -5,8 +5,6 @@ Cadastrar responsáveis de aluno da instituição
 ### ATORES
 Funcionário da secretaria
 
-Aluno
-
 Responsável
 ### PRÉ-CONDIÇÕES
 1. O responsável deve ser maior de 18 anos.
