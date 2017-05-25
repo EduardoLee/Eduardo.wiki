@@ -45,35 +45,35 @@ FLUXO PRINCIPAL
 
 **1. Aluno**
 
-1.1 Nome
+    1.1 Nome
 
-1.2 RG
+    1.2 RG
 
-1.3 CPF
+    1.3 CPF
 
-1.4 Endereço
+    1.4 Endereço
 
-1.5 Telefone
+    1.5 Telefone
 
-1.6 Data de nascimento
+    1.6 Data de nascimento
 
-1.7 Turma
+    1.7 Turma
 
-1.8 Data de entrada
+    1.8 Data de entrada
 
 **2. Responsável**
 
-2.1 Nome
+    2.1 Nome
 
-2.2 RG
+    2.2 RG
 
-2.3 CPF
+    2.3 CPF
 
-2.4 Endereço
+    2.4 Endereço
 
-2.5 Telefone
+    2.5 Telefone
 
-2.6 Alunos relacionados
+    2.6 Alunos relacionados
 ### REGRAS DE NEGÓCIO
 
 1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
