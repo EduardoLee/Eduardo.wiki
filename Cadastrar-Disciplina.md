@@ -9,15 +9,15 @@ Professor
 ### PRÉ-CONDIÇÕES
 * Cada disciplina pode ter somente um professor cadastrado
 ### FLUXO PRINCIPAL
-1.Funcionário seleciona opção "cadastrar disciplina"
+1. Funcionário seleciona opção "cadastrar disciplina"
 
-2.Preenche os dados e seleciona o professor
+2. Preenche os dados e seleciona o professor
 
-3.Salva o cadastro
+3. Salva o cadastro
 
-4.Finaliza e volta para tela de início
+4. Finaliza e volta para tela de início
 ### FLUXOS ALTERNATIVOS
-1.Alteração da Disciplina
+1. Alteração da Disciplina
 
     1.1 Funcionário seleciona opção "alterar disciplina"
 
@@ -25,10 +25,10 @@ Professor
 
     1.3 Salva as alterações
 ### ESTRUTURA DE DADOS
-1.Nome da disciplina
+1. Nome da disciplina
 
-2.Professor
+2. Professor
 
-3.Turmas relacionadas
+3. Turmas relacionadas
 ### REGRAS DE NEGÓCIO
 As disciplinas são organizadas numa sequência numeral crescente, cujo números são por ordem de cadastramento.
