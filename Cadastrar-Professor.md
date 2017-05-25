@@ -19,8 +19,7 @@ Professor
     1.5 Carteira de vacinação
 
     1.6 Comprovante de residência
-FLUXO PRINCIPAL
-
+### FLUXO PRINCIPAL
 1. Funcionário seleciona opção "cadastrar professor"
 
 2. Confere documentos e preenche os dados
