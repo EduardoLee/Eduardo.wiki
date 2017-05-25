@@ -17,11 +17,11 @@ Professor
 
 4. Finaliza e volta para tela de início
 ### FLUXOS ALTERNATIVOS
-1. Alteração da Disciplina
+1.Alteração de cadastro da disciplina
 
-    1.1 Funcionário seleciona opção "alterar disciplina"
+    1.1 Funcionário seleciona opção "alterar cadastro da disciplina"
 
-    1.2 Altera os dados ou exclui
+    1.2 Altera os dados ou exclui o cadastro
 
     1.3 Salva as alterações
 ### ESTRUTURA DE DADOS
