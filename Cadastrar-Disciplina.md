@@ -1,50 +1,32 @@
 ### NOME
-
 Cadastro de disciplina
-
 ### DESCRIÇÃO
-
 Cadastrar disciplina na grade escolar
-
 ### ATORES
-
-Funcionário
+Funcionário da secretaria
 
 Professor
-
 ### PRÉ-CONDIÇÕES
+* Cada disciplina pode ter somente um professor cadastrado
+### FLUXO PRINCIPAL
+1.Funcionário seleciona opção "cadastrar disciplina"
 
-{ Pré condição 1}
-FLUXO PRINCIPAL
+2.Preenche os dados e seleciona o professor
 
-1.{Passo 1}
+3.Salva o cadastro
 
-2.{Passo 2}
-
-3.{Passo 3}
-
-4.{Passo 4}
-
+4.Finaliza e volta para tela de início
 ### FLUXOS ALTERNATIVOS
-
-(A1){Fluxo alternativo}
-
-1.{Passo 1}
+1.Alteração da Disciplina
 
 2.{Passo 2}
 
 3.{Passo 3}
-
 ### ESTRUTURA DE DADOS
+1.Nome da disciplina
 
-(Estrutura)
+2.Professor
 
-1.{Campo 1}
-
-2.{Campo 2}
-
-3.{Campo 3}
-
+3.Turmas relacionadas
 ### REGRAS DE NEGÓCIO
-
-(RN1){Regra de negócio 1}
+As disciplinas são organizadas numa sequência numeral crescente, cujo números são por ordem de cadastramento.
