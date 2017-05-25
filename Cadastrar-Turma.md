@@ -1,40 +1,37 @@
-## # DESCRIÇÃO
-
+### DESCRIÇÃO
 Efetuar o cadastro de turmas no sistema
-
-## # ATORES
-
+### ATORES
 Secretária
-## # PRÉ-CONDIÇÕES
-
+### PRÉ-CONDIÇÕES
 Cadastro de curso
 Cadastro de disciplina
-## # FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
+1.Usuário acessa o cadastro de turmas
 
-Usuário acessa o cadastro de turmas
-Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
-Usuário seleciona opção "INCLUIR"
-Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
-Usuário preenche todos os campos e clica em "SALVAR"
-Sistema valida as informações de acordo com as regras: RN1, RN2
-Sistema exibe mensagem de sucesso "Turma salva com sucesso"
-FLUXOS ALTERNATIVOS
+2.Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
 
+3.Usuário seleciona opção "INCLUIR"
+
+4.Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+
+5.Usuário preenche todos os campos e clica em "SALVAR"
+
+6.Sistema valida as informações de acordo com as regras: RN1, RN2
+
+7.Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+### FLUXOS ALTERNATIVOS
 Nome da turma duplicado
 
 Sistema valida regra de negócio RN1
 Sistema exibe mensagem "Já existe turma com o mesmo nome"
 ESTRUTURA DE DADOS
-
-## # TURMA
-
+### TURMA
 NOME
 TURNO
 CURSO
 DISCIPLINA
 ANO LETIVO
-REGRAS DE NEGÓCIO
-
+### REGRAS DE NEGÓCIO
 (RN1) Validar o nome da turma
 
 O sistema não deve permitir o cadastro de turma com um nome já existente
