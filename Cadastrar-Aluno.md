@@ -7,13 +7,13 @@ Funcionário da Secretaria
 
 Aluno
 ### PRÉ-CONDIÇÕES
-1.Documentos do responsável do aluno, para os menores de idade.
+1. Documentos do responsável do aluno, para os menores de idade.
 * RG
 * CPF
 * COMPROVANTE DE RESIDÊNCIA
 * ASSINATURA
 
-2.Documentos do aluno
+2. Documentos do aluno
 * RG
 * CPF
 * HISTÓRICO DO ENSINO FUNDAMENTAL
@@ -30,7 +30,7 @@ Aluno
 
 5. Finaliza e volta para tela de início
 ### FLUXOS ALTERNATIVOS
-1.Alteração de aluno
+1. Alteração de aluno
 
     1.1 Funcionário seleciona opção "alterar aluno"
 
