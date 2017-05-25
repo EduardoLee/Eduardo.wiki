@@ -8,6 +8,7 @@ Funcionário da secretaria
 Professor
 ### PRÉ-CONDIÇÕES
 1. Documentos necessário para cadastro do professor
+
     1.1 RG
 
     1.2 CPF
