@@ -11,9 +11,9 @@ Efetua a inclusão do aluno em uma turma.
 Funcionário da secretaria
 ### PRÉ-CONDIÇÕES
 
-Cadastrar Aluno
+[Cadastrar Aluno](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Aluno)
 
-Cadastrar Turma
+[Cadastrar Turma](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Turma)
 ### FLUXO PRINCIPAL
 
 Usuário acessa a tela de enturmação
