@@ -1,16 +1,10 @@
 ### DESCRIÇÃO
-{Descrição}
-
+Transferir um aluno para outra turma
 ### ATORES
-{Ator 1}
-
-{Ator 2}
-
-{Ator 3}
-
+Funcionário da secretaria
 ### PRÉ-CONDIÇÕES
-{ Pré condição 1}
-
+* [Cadastrar Aluno](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Aluno)
+* [Cadastrar Turma](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Turma)
 ### FLUXO PRINCIPAL
 
 1.{Passo 1}
