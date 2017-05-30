@@ -1,15 +1,9 @@
 ### DESCRIÇÃO
-{Descrição}
-
+Digitar as notas das avaliações realizados pelo professor dentro do prazo
 ### ATORES
-{Ator 1}
-
-{Ator 2}
-
-{Ator 3}
-
+Professor
 ### PRÉ-CONDIÇÕES
-{ Pré condição 1}
+* [Cadastro professor]
 
 ### FLUXO PRINCIPAL
 
@@ -40,4 +34,4 @@
 3.{Campo 3}
 
 ### REGRAS DE NEGÓCIO
-(RN1){Regra de negócio 1}
+(RN1)Inserir notas dentro do prazo do bimestre/trimestre
