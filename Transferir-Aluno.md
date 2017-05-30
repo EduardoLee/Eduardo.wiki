@@ -13,18 +13,18 @@ Funcionário da secretaria
 5. Concluir transferência
 
 ### FLUXOS ALTERNATIVOS
-1. Limite de alunos por turma atingido
-    1.1 Sistema consulta a quatidade de alunos na turma desejada
+**1. Limite de alunos por turma atingido**
+
+    1.1 Sistema consulta a quantidade de alunos na turma desejada
+
     1.2 Emite um aviso "Turma cheia"
-    1.3 Sistema volta para o ínicio
+
+    1.3 Sistema volta para o início
+
 ### ESTRUTURA DE DADOS
-(Estrutura)
-
-1.{Campo 1}
-
-2.{Campo 2}
-
-3.{Campo 3}
-
+1. Turma
+2. Aluno
+3. Data
+4. Nome do funcionário
 ### REGRAS DE NEGÓCIO
-(RN1){Regra de negócio 1}
+(RN1)Não ultrapassar limite de alunos por turma
