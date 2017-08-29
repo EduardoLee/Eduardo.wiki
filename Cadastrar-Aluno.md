@@ -56,6 +56,8 @@ Aluno
 
     1.8 Data de entrada
 
+    1.9 Histórico escolar
+
 **2. Responsável**
 
     2.1 Nome
@@ -69,5 +71,7 @@ Aluno
     2.5 Telefone
 
     2.6 Alunos relacionados
+
+    2.7 Data de nascimento
 ### REGRAS DE NEGÓCIO
 1. Os alunos são organizados numa sequência numeral crescente, cujo números são por ordem de cadastramento.
