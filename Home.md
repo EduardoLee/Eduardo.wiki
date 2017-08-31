@@ -4,6 +4,7 @@
 * [Cadastrar aluno](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Aluno)
 * [Cadastrar responsável](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Respons%C3%A1vel)
 * [Cadastrar turma](https://github.com/EduardoLee/Eduardo/wiki/Cadastrar-Turma)
+* [Cadastrar secretario]
 ### Acadêmico
 * [Enturmar aluno](https://github.com/EduardoLee/Eduardo/wiki/Enturmar-aluno)
 * [Transferir aluno](https://github.com/EduardoLee/Eduardo/wiki/Transferir-Aluno)
