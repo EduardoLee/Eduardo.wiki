@@ -27,7 +27,7 @@ Professor
 ### ESTRUTURA DE DADOS
 1. Nome da disciplina
 
-2. Professor
+2. Carga Horária
 
 3. Turmas relacionadas
 ### REGRAS DE NEGÓCIO
